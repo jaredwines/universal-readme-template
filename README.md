@@ -21,9 +21,27 @@ The template provides a non-exhaustive core: project identity and purpose, repos
 3. Adapt the template to the project, preserving unique documentation, established references and safeguards.
 4. Compare the proposed README against the previous valid version. Obtain applicable authorization before writing, then verify the complete saved content and affected references.
 
-Example request:
+### On-demand usage
 
-> Improve this project's README using https://github.com/jaredwines/universal-readme-template. Preserve meaningful existing documentation and project-specific sections.
+Use this request when creating, improving or maintaining a project's README:
+
+> Use the Universal README Template at https://github.com/jaredwines/universal-readme-template to create, improve or maintain this project's README as appropriate.
+>
+> Retrieve the authoritative template, respect applicable revision requirements, adapt it to the actual project, preserve all meaningful existing documentation and safeguards, and verify the result. Follow existing project instructions and authorization requirements. Avoid unnecessary changes.
+
+### Permanent project adoption
+
+For consistent future usage, add the following to the project's custom instructions or designated governing instructions:
+
+> **README Management**
+>
+> Use the Universal README Template at https://github.com/jaredwines/universal-readme-template for applicable README creation, improvement and maintenance.
+>
+> Retrieve the authoritative readme-template.md at the applicable authorized revision when needed. Follow its adaptation, preservation and verification requirements while respecting project-specific instructions and permissions. Preserve meaningful documentation and references, avoid unnecessary changes and retain the existing README when no meaningful improvement is justified.
+>
+> Template adoption does not independently authorize modifications or introduce a runtime dependency.
+
+Retrieve the template only when relevant to README work. Preserve meaningful project-specific sections and respect existing valid authorization.
 
 No framework installation, synchronization service or runtime dependency is required.
 
