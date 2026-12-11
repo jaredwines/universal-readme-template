@@ -28,6 +28,8 @@ The template may be used independently without installing the Project Source Fra
 
 [Explain significant components, responsibilities, dependencies and interactions. Include a diagram only when it improves understanding. Omit this section when the repository structure provides sufficient explanation.]
 
+[For useful diagrams in Architecture or other applicable sections, prefer fenced Mermaid Markdown where supported by the destination renderer. Choose the simplest suitable diagram type: flowchart for architecture or workflows, sequence diagram for interactions, state diagram for lifecycle behavior, or another appropriate type. Base diagrams on verified project sources; use concise labels, clear relationships, readable layouts and adequate contrast. Avoid unnecessary styling and reliance on color alone. Include meaningful accessible titles and descriptions (accTitle and accDescr where supported) and accompanying text that conveys the essential information. Use a suitable existing format, text or table when Mermaid is unsupported or less appropriate.]
+
 ## Installation
 
 [Document actual prerequisites, access requirements, installation, configuration and verification steps.]
@@ -96,6 +98,7 @@ README maintenance
 - Preserve meaningful heading anchors and filenames, or reconcile affected references within the authorized scope. Disclose unresolved broken references.
 - Keep onboarding and maintenance guidance synchronized with affected governing sources.
 - Use standard Markdown, concise prose, relative repository links and diagrams only where useful.
+- Keep diagrams synchronized with verified project content. For Mermaid, use syntax supported by the destination renderer and version; consult official GitHub and Mermaid documentation when needed. Verify factual accuracy, syntax, rendered readability and accessibility, including light and dark themes where applicable. If rendering cannot be verified, disclose that limitation; do not claim successful rendering. Preserve meaningful existing diagrams and avoid unnecessary dependencies or external services.
 - Do not duplicate governing instructions, invent missing information or expose confidential data; HTML comments are visible in raw source and are not private storage.
 - Keep validation claims evidence-based and distinguish historical results from current verification.
 
