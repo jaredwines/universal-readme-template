@@ -14,7 +14,7 @@ A flexible, reusable, AI-ready Markdown template for creating and improving proj
 
 The template provides a non-exhaustive core: project identity and purpose, repository structure, architecture where useful, installation, usage and validation status. Add project-specific sections where appropriate, omit inapplicable sections and resolve placeholders. Optional AI onboarding and maintenance guidance appears in HTML comments and is subordinate to actual governing instructions.
 
-Diagrams are optional. Prefer Mermaid where supported and useful; follow the template's guidance for diagram selection, accuracy, readability, accessibility, renderer compatibility and maintenance verification.
+Include diagrams and charts when they meaningfully improve understanding; otherwise omit them. Prefer Mermaid where supported and select the simplest suitable visualization, using other formats, text or tables when more appropriate. Follow the template's guidance for visualization selection, accuracy, readability, accessibility, renderer compatibility and maintenance verification. Quantitative charts require traceable data, appropriate labels, units and scales, and a clear distinction between measurements, estimates and illustrative examples; never fabricate measurements or substitute zero for missing data.
 
 ## Usage
 
