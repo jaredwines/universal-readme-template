@@ -14,12 +14,14 @@ A flexible, reusable, AI-ready Markdown template for creating and improving proj
 
 The template provides a non-exhaustive core: project identity and purpose, repository structure, architecture where useful, installation, usage and validation status. Add project-specific sections where appropriate, omit inapplicable sections and resolve placeholders. Optional AI onboarding and maintenance guidance appears in HTML comments and is subordinate to actual governing instructions.
 
+Diagrams are optional. Prefer Mermaid where supported and useful; follow the template's guidance for diagram selection, accuracy, readability, accessibility, renderer compatibility and maintenance verification.
+
 ## Usage
 
 1. Retrieve the raw [readme-template.md](readme-template.md) through authorized access and identify its revision.
 2. Review the existing README, actual project sources and applicable governing instructions.
 3. Adapt the template to the project, preserving unique documentation, established references and safeguards.
-4. Compare the proposed README against the previous valid version. Obtain applicable authorization before writing, then verify the complete saved content and affected references.
+4. Compare the proposed README against the previous valid version, or validate a new README against verified project sources. If required existing content or history is unavailable, disclose the limitation and do not claim complete preservation. Obtain applicable authorization before writing, then verify the complete saved content and affected references.
 
 ### On-demand usage
 
@@ -47,7 +49,7 @@ No framework installation, synchronization service or runtime dependency is requ
 
 ## Customization and Content Preservation
 
-The template standardizes organization, not the information a project may contain. Retain meaningful feature descriptions, examples, maintenance and recovery procedures, security guidance, validation evidence, historical references and other specialized content. Consolidate overlapping material only when its substantive meaning is preserved. Keep established headings, filenames and links where useful; verify references after authorized changes.
+The template standardizes organization, not the information a project may contain. Retain meaningful feature descriptions, examples, maintenance and recovery procedures, security guidance, validation evidence, historical references and other specialized content. Consolidate overlapping material only when its substantive meaning is preserved. Keep established headings, heading anchors, filenames and links where useful; verify affected references after authorized changes and disclose unresolved broken references.
 
 ## AI Onboarding and Maintenance
 
