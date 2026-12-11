@@ -25,9 +25,9 @@ The template provides a non-exhaustive core: project identity and purpose, repos
 
 Use this request when creating, improving or maintaining a project's README:
 
-> Use the Universal README Template at https://github.com/jaredwines/universal-readme-template to create, improve or maintain this project's README as appropriate.
->
-> Retrieve the authoritative template, respect applicable revision requirements, adapt it to the actual project, preserve all meaningful existing documentation and safeguards, and verify the result. Follow existing project instructions and authorization requirements. Avoid unnecessary changes.
+> Create, improve or maintain this project's README using https://github.com/jaredwines/universal-readme-template.
+
+When applying this request, retrieve the authoritative template, respect applicable revision requirements, adapt it to the actual project, preserve all meaningful existing documentation and safeguards, and verify the result. Follow existing project instructions and authorization requirements. Avoid unnecessary changes.
 
 ### Permanent project adoption
 
