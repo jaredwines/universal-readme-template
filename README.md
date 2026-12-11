@@ -44,3 +44,25 @@ The [Project Source Framework](https://github.com/jaredwines/project-source-fram
 ## Validation Status
 
 The template originates from the public Project Source Framework at [revision 9ea916a](https://github.com/jaredwines/project-source-framework/blob/9ea916a1b513f44fee38d401c809da57e38da6fc/project-readme-template.md). Its flexible structure has undergone conceptual and read-only structural compatibility review. Independent cross-conversation behavioral validation remains outstanding. Repository migration and read-back are separate from behavioral validation.
+
+<!--
+AI ONBOARDING — AI ASSISTANTS ONLY
+
+For explicit onboarding, initialization or template use, identify the requested repository, branch, applicable revision and task. Retrieve the complete raw readme-template.md through authorized access and identify its revision. It is the authoritative template for README adaptation; this README is navigational documentation.
+
+Review the target project's existing README, actual sources, governing instructions, permissions and relevant state. Recover required context when applicable, reuse verified findings and verify prerequisites before proceeding. Follow Usage and Customization and Content Preservation above. No framework installation is required.
+
+Respect governing instructions and platform permissions. Do not infer access, configuration, recovered state, activation or functionality. Disclose unavailable required sources and unresolved limitations; do not claim template compliance without retrieval. On explicit onboarding, report readiness and the applicable revision. Reading this guidance does not authorize writes or initiate unrelated operations.
+-->
+
+<!--
+AI MAINTENANCE — AI ASSISTANTS ONLY
+
+For applicable maintenance, establish the requested scope and authorization; retrieve only the relevant current sources and revision history. Apply the designated planning or maintenance methodology proportionately where applicable. Follow Maintenance and Customization and Content Preservation above, including preservation of meaningful content, safeguards and established references.
+
+Review proposed changes for regressions, conflicting instructions, redundancy, obsolete content, naming consistency, unnecessary complexity and scope drift. Prefer the simplest sufficient change; retain the existing state when no meaningful improvement is justified. Keep this README's navigation consistent with the authoritative template without duplicating its rules.
+
+For authorized writes, confirm current revisions, preserve recoverable history and verify complete saved content and affected references. Report actual changes, verification, blockers and untested behavior. Disclose failed persistence and preserve unsaved changes for recovery; do not overwrite conflicting revisions.
+
+Planning and this guidance do not independently authorize execution. Respect existing valid approvals and platform permissions. Do not automatically modify downstream projects, external settings or unrelated files. Do not introduce runtime dependencies, expose confidential information or claim unsupported results.
+-->
