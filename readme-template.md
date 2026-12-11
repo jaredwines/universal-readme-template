@@ -7,7 +7,11 @@ TEMPLATE ADAPTATION — AI ASSISTANTS ONLY
 
 This template provides a flexible, non-exhaustive documentation structure. Adapt its sections and organization to the actual project. Retain applicable core sections, omit inapplicable sections, and add meaningful project-specific sections wherever they improve clarity or preserve existing documentation.
 
+Use this adaptation guidance when creating or improving a README; do not copy this adaptation comment into the finished README. Retain and tailor AI onboarding and maintenance guidance only where applicable.
+
 When adapting an existing README, identify and preserve its unique information, functionality descriptions, requirements, safeguards, examples, references, maintenance procedures and validation evidence. Consolidate overlapping content only when its substantive meaning is retained. Do not remove meaningful documentation merely because it does not fit a predefined section. Before finalizing, compare the adapted README with the previous valid version to verify preservation of meaningful content and references.
+
+For a new README, validate its content against verified project sources. If an existing README or required previous version cannot be retrieved, disclose the limitation and do not claim complete content preservation.
 
 The template may be used independently without installing the Project Source Framework or introducing additional runtime dependencies. Adapt AI navigation to the project's actual governing sources and capabilities; omit inapplicable guidance.
 -->
@@ -89,6 +93,7 @@ Procedure
 README maintenance
 - Keep project identity, source responsibilities, architecture, installation, usage and validation information accurate and consistent.
 - Preserve meaningful project-specific documentation and established naming conventions.
+- Preserve meaningful heading anchors and filenames, or reconcile affected references within the authorized scope. Disclose unresolved broken references.
 - Keep onboarding and maintenance guidance synchronized with affected governing sources.
 - Use standard Markdown, concise prose, relative repository links and diagrams only where useful.
 - Do not duplicate governing instructions, invent missing information or expose confidential data; HTML comments are visible in raw source and are not private storage.
