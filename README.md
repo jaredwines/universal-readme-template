@@ -14,7 +14,9 @@ A flexible, reusable, AI-ready Markdown template for creating and improving proj
 
 The template provides a non-exhaustive core: project identity and purpose, repository structure, architecture where useful, installation, usage and validation status. Add project-specific sections where appropriate, omit inapplicable sections and resolve placeholders. Optional AI onboarding and maintenance guidance appears in HTML comments and is subordinate to actual governing instructions.
 
-Include diagrams and charts when they meaningfully improve understanding; otherwise omit them. Prefer Mermaid where supported and select the simplest suitable visualization, using other formats, text or tables when more appropriate. Follow the template's guidance for visualization selection, accuracy, readability, accessibility, renderer compatibility and maintenance verification. Quantitative charts require traceable data, appropriate labels, units and scales, and a clear distinction between measurements, estimates and illustrative examples; never fabricate measurements or substitute zero for missing data.
+Include diagrams and charts when they meaningfully improve understanding; otherwise omit them. Prefer Mermaid where supported and select the simplest suitable visualization, using other formats, text or tables when more appropriate. Follow the template's guidance for visualization selection, accuracy, readability, accessibility, renderer compatibility and maintenance verification.
+
+Quantitative charts require traceable data, appropriate labels, units and scales, and a clear distinction between measurements, estimates and illustrative examples; never fabricate measurements or substitute zero for missing data.
 
 ## Usage
 
@@ -49,13 +51,21 @@ No framework installation, synchronization service or runtime dependency is requ
 
 ## Customization and Content Preservation
 
-The template standardizes organization, not the information a project may contain. Retain meaningful feature descriptions, examples, maintenance and recovery procedures, security guidance, validation evidence, historical references and other specialized content. Consolidate overlapping material only when its substantive meaning is preserved. Keep established headings, heading anchors, filenames and links where useful; verify affected references after authorized changes and disclose unresolved broken references.
+The template standardizes organization, not the information a project may contain. Retain meaningful feature descriptions, examples, maintenance and recovery procedures, security guidance, validation evidence, historical references and other specialized content.
+
+Consolidate overlapping material only when its substantive meaning is preserved. Keep established headings, heading anchors, filenames and links where useful; verify affected references after authorized changes and disclose unresolved broken references.
 
 ## AI Onboarding and Maintenance
 
-To use this repository's AI guidance, provide its repository URL to your AI assistant and request an applicable operation, such as "Initialize this project using its README" or "Maintain this project using its README guidance."
+To use this repository's AI guidance, provide its repository URL to your AI assistant and request an applicable operation, such as "Explain how to use the Universal README Template," "Create, improve or maintain my project’s README using this template," or "Review this repository’s README guidance."
 
-AI assistants should retrieve the complete raw Markdown of `README.md` and, when applicable to template use or maintenance, the authoritative `readme-template.md` at their applicable authorized revisions, including HTML comments, rather than relying only on rendered pages. Consult the applicable AI ONBOARDING and AI MAINTENANCE guidance, adapt the template to actual project needs, respect governing instructions and permissions, and disclose unavailable required sources. This guidance provides navigation, not independent authority or permission. These requests do not independently grant write permissions. Do not invent access, configuration, evidence or execution, or initiate unrelated workflows. HTML comments are visible in raw source and are not private storage.
+AI assistants should retrieve the complete raw Markdown of `README.md` and, when applicable to template use or maintenance, the authoritative `readme-template.md` at their applicable authorized revisions, including HTML comments, rather than relying only on rendered pages.
+
+Consult the applicable AI ONBOARDING and AI MAINTENANCE guidance, adapt the template to actual project needs, respect governing instructions and permissions, and disclose unavailable required sources. This guidance provides navigation, not independent authority or permission.
+
+These requests do not independently grant write permissions. Do not invent access, configuration, evidence or execution, or initiate unrelated workflows. HTML comments are visible in raw source and are not private storage.
+
+If your AI assistant cannot retrieve the required raw Markdown, enable authorized repository access or provide the complete raw source directly.
 
 ## Maintenance
 
@@ -87,4 +97,6 @@ Review proposed changes for regressions, conflicting instructions, redundancy, o
 For authorized writes, confirm current revisions, preserve recoverable history and verify complete saved content and affected references. Report actual changes, verification, blockers and untested behavior. Disclose failed persistence and preserve unsaved changes for recovery; do not overwrite conflicting revisions.
 
 Planning and this guidance do not independently authorize execution. Respect existing valid approvals and platform permissions. Do not automatically modify downstream projects, external settings or unrelated files. Do not introduce runtime dependencies, expose confidential information or claim unsupported results.
+
+For presentation-affecting README changes, verify the affected rendered sections at representative narrow and desktop widths and in light and dark themes where supported. Check visual hierarchy, spacing, wrapping, table and code-block overflow, navigation, legibility and applicable accessibility requirements, including diagram and chart readability, label wrapping and alignment where relevant. Distinguish source-based checks from actual rendered verification; disclose any unavailable or unverified previews.
 -->
