@@ -53,7 +53,9 @@ The template standardizes organization, not the information a project may contai
 
 ## AI Onboarding and Maintenance
 
-Consult the raw template and adapt its AI-only guidance to actual project needs. It provides navigation, not independent authority or permission. Do not invent access, configuration, evidence or execution, or initiate unrelated workflows. HTML comments are visible in raw source and are not private storage.
+To use this repository's AI guidance, provide its repository URL to your AI assistant and request an applicable operation, such as "Initialize this project using its README" or "Maintain this project using its README guidance."
+
+AI assistants should retrieve the complete raw Markdown of `README.md` and, when applicable to template use or maintenance, the authoritative `readme-template.md` at their applicable authorized revisions, including HTML comments, rather than relying only on rendered pages. Consult the applicable AI ONBOARDING and AI MAINTENANCE guidance, adapt the template to actual project needs, respect governing instructions and permissions, and disclose unavailable required sources. This guidance provides navigation, not independent authority or permission. These requests do not independently grant write permissions. Do not invent access, configuration, evidence or execution, or initiate unrelated workflows. HTML comments are visible in raw source and are not private storage.
 
 ## Maintenance
 
