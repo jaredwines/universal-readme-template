@@ -19,6 +19,8 @@ Tailor natural-language usage examples to the project's actual supported operati
 
 When adapting an existing README, identify and preserve its unique information, functionality descriptions, requirements, safeguards, examples, references, maintenance procedures and validation evidence. Consolidate overlapping content only when its substantive meaning is retained. Do not remove meaningful documentation merely because it does not fit a predefined section. Before finalizing, compare the adapted README with the previous valid version to verify preservation of meaningful content and references.
 
+When maintaining an existing README, assess documentation impact using the requested scope, verified changes, relevant dependencies and existing content. Limit retrieval, review and edits to affected areas unless broader review is requested or justified by material defects, dependencies or cumulative risk. Preserve unaffected content and avoid formatting or wording changes without a meaningful benefit. If required evidence is unavailable, disclose the limitation rather than assuming there is no impact.
+
 For a new README, validate its content against verified project sources. If an existing README or required previous version cannot be retrieved, disclose the limitation and do not claim complete content preservation.
 
 The template may be used independently without installing the Project Source Framework or introducing additional runtime dependencies. Adapt AI navigation to the project's actual governing sources and capabilities; omit inapplicable guidance.
@@ -99,7 +101,7 @@ Purpose
 
 Procedure
 1. For applicable maintenance, reuse verified context and retrieve only the raw README, governing sources, affected files and revision history needed for the task.
-2. Establish the requested scope, existing state, requirements and authorization.
+2. Establish the requested scope, existing state, requirements, authorization and documentation impact. Select the smallest sufficient review scope, reuse verified findings and expand only when justified.
 3. Apply the designated planning and maintenance methodology proportionately.
 4. Preserve valid requirements, functionality, unique content, records, configuration and safeguards.
 5. Assess cumulative redundancy, unnecessary complexity, inconsistencies, obsolete content, regressions and unintended scope drift.
@@ -124,7 +126,8 @@ Boundaries
 - Planning does not independently authorize execution.
 - Respect existing valid approvals without requesting redundant authorization.
 - Do not replace functioning sources or introduce additional dependencies merely to conform to this template.
-- Retain existing content when no meaningful improvement is justified.
+- Retain the existing README unchanged when no meaningful improvement is justified. Report the review scope, no-change outcome and any limitations; do not rewrite, save or commit unchanged content. Repeated application against unchanged relevant sources should produce no further modifications unless new evidence or a meaningful defect justifies them.
+- Do not introduce mandatory planning, audit or repeated maintenance cycles. Follow applicable governing requirements and recommend additional review only when justified.
 - Do not automatically modify downstream projects, external settings or unrelated sources.
 
 Project-specific guidance

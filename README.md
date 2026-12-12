@@ -33,6 +33,16 @@ Use this request when creating, improving or maintaining a project's README:
 
 When applying this request, retrieve the authoritative template, respect applicable revision requirements, adapt it to the actual project, preserve all meaningful existing documentation and safeguards, and verify the result. Follow existing project instructions and authorization requirements. Avoid unnecessary changes.
 
+### Change-aware maintenance
+
+Apply the template proportionately to the requested work and actual documentation impact.
+
+- No meaningful documentation impact: retain the README unchanged.
+- Limited impact: update only affected sections and references.
+- Broader impact or an explicitly requested comprehensive review: expand the review as justified.
+
+Reuse verified context and preserve unaffected documentation. Repeated application should not produce unnecessary rewrites or commits. Report meaningful findings and limitations, and follow existing authorization and governing requirements without introducing mandatory additional planning or audit cycles.
+
 ### Permanent project adoption
 
 For consistent future usage, add the following to the project's custom instructions or designated governing instructions:
