@@ -18,7 +18,9 @@ For a new README, validate its content against verified project sources. If an e
 The template may be used independently without installing the Project Source Framework or introducing additional runtime dependencies. Adapt AI navigation to the project's actual governing sources and capabilities; omit inapplicable guidance.
 -->
 
-**AI assistants:** For applicable onboarding or maintenance, retrieve the complete raw Markdown of this README at its applicable authorized revision, including HTML comments, rather than relying only on the rendered page. Consult the applicable AI ONBOARDING and AI MAINTENANCE guidance, respect governing instructions and permissions, and disclose unavailable required sources. HTML comments are not private storage.
+**AI onboarding and maintenance:** To use this project's AI guidance, provide the repository URL to your AI assistant and request an applicable operation, such as "Initialize this project using its README" or "Maintain this project using its README guidance."
+
+AI assistants should retrieve the complete raw Markdown of this README at its applicable authorized revision, including HTML comments, rather than relying only on the rendered page. Consult the applicable AI ONBOARDING and AI MAINTENANCE guidance, respect governing instructions and permissions, and disclose unavailable required sources. These requests do not independently grant write permissions. HTML comments are not private storage.
 
 ## Repository Structure
 
