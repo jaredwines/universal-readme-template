@@ -9,12 +9,16 @@ This template provides a flexible, non-exhaustive documentation structure. Adapt
 
 Use this adaptation guidance when creating or improving a README; do not copy this adaptation comment into the finished README. Retain and tailor AI onboarding and maintenance guidance only where applicable.
 
+Keep detailed AI-only onboarding and maintenance guidance in separate HTML comments. When either block is retained, include a concise visible raw-source discovery note using the example below; tailor its placement, source references and block names to the actual project, and reuse an equivalent existing note rather than duplicating it. Omit the note if neither block is applicable. Keep useful human-facing onboarding and maintenance documentation visible. Do not require README retrieval for unrelated operations.
+
 When adapting an existing README, identify and preserve its unique information, functionality descriptions, requirements, safeguards, examples, references, maintenance procedures and validation evidence. Consolidate overlapping content only when its substantive meaning is retained. Do not remove meaningful documentation merely because it does not fit a predefined section. Before finalizing, compare the adapted README with the previous valid version to verify preservation of meaningful content and references.
 
 For a new README, validate its content against verified project sources. If an existing README or required previous version cannot be retrieved, disclose the limitation and do not claim complete content preservation.
 
 The template may be used independently without installing the Project Source Framework or introducing additional runtime dependencies. Adapt AI navigation to the project's actual governing sources and capabilities; omit inapplicable guidance.
 -->
+
+**AI assistants:** For applicable onboarding or maintenance, retrieve the complete raw Markdown of this README at its applicable authorized revision, including HTML comments, rather than relying only on the rendered page. Consult the applicable AI ONBOARDING and AI MAINTENANCE guidance, respect governing instructions and permissions, and disclose unavailable required sources. HTML comments are not private storage.
 
 ## Repository Structure
 
