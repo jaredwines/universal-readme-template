@@ -7,9 +7,15 @@ TEMPLATE ADAPTATION — AI ASSISTANTS ONLY
 
 This template provides a flexible, non-exhaustive documentation structure. Adapt its sections and organization to the actual project. Retain applicable core sections, omit inapplicable sections, and add meaningful project-specific sections wherever they improve clarity or preserve existing documentation.
 
+Include concise navigation links for long or complex READMEs when they meaningfully improve usability. Preserve established heading anchors and verify navigation targets.
+
+Use one clear project title, a concise purpose and a logical, task-oriented section order. Nest headings consistently and use consistent capitalization, short paragraphs, purposeful lists and restrained emphasis. Use descriptive links and consistent formatting for commands, filenames and code. Use compact tables with descriptive headers for genuinely tabular information; prefer lists or prose for lengthy explanations or procedures when more readable. Provide meaningful alternative text or equivalent explanations for informative images. Keep important actions and limitations easy to find, prefer standard renderer-supported Markdown, and avoid decorative clutter, fixed-width layouts and unnecessary styling.
+
 Use this adaptation guidance when creating or improving a README; do not copy this adaptation comment into the finished README. Retain and tailor AI onboarding and maintenance guidance only where applicable.
 
 Keep detailed AI-only onboarding and maintenance guidance in separate HTML comments. When either block is retained, include a concise visible raw-source discovery note using the example below; tailor its placement, source references and block names to the actual project, and reuse an equivalent existing note rather than duplicating it. Omit the note if neither block is applicable. Keep useful human-facing onboarding and maintenance documentation visible. Do not require README retrieval for unrelated operations.
+
+Tailor natural-language usage examples to the project's actual supported operations and authorization boundaries. Distinguish onboarding, readiness verification, installation, planning and authorized maintenance where applicable; do not imply that reading a README initiates unrelated operations.
 
 When adapting an existing README, identify and preserve its unique information, functionality descriptions, requirements, safeguards, examples, references, maintenance procedures and validation evidence. Consolidate overlapping content only when its substantive meaning is retained. Do not remove meaningful documentation merely because it does not fit a predefined section. Before finalizing, compare the adapted README with the previous valid version to verify preservation of meaningful content and references.
 
@@ -21,6 +27,8 @@ The template may be used independently without installing the Project Source Fra
 **AI onboarding and maintenance:** To use this project's AI guidance, provide the repository URL to your AI assistant and request an applicable operation, such as "Initialize this project using its README" or "Maintain this project using its README guidance."
 
 AI assistants should retrieve the complete raw Markdown of this README at its applicable authorized revision, including HTML comments, rather than relying only on the rendered page. Consult the applicable AI ONBOARDING and AI MAINTENANCE guidance, respect governing instructions and permissions, and disclose unavailable required sources. These requests do not independently grant write permissions. HTML comments are not private storage.
+
+If your AI assistant cannot retrieve the required raw Markdown, enable authorized repository access or provide the complete raw source directly.
 
 ## Repository Structure
 
@@ -106,7 +114,9 @@ README maintenance
 - Preserve meaningful heading anchors and filenames, or reconcile affected references within the authorized scope. Disclose unresolved broken references.
 - Keep onboarding and maintenance guidance synchronized with affected governing sources.
 - Use standard Markdown, concise prose, relative repository links and diagrams and charts only where useful.
+- For presentation-affecting README changes, verify the affected rendered sections at representative narrow and desktop widths and in light and dark themes where supported. Check visual hierarchy, spacing, wrapping, table and code-block overflow, navigation, legibility and applicable accessibility requirements. Distinguish source-based checks from actual rendered verification; disclose any unavailable or unverified previews.
 - Keep diagrams and charts synchronized with verified project content. For Mermaid, use syntax supported by the destination renderer and version; consult official GitHub and Mermaid documentation when needed. Verify factual accuracy, chart data, labels, units, periods and scales against applicable sources, syntax, rendered readability and accessibility, including light and dark themes where applicable. If rendering cannot be verified, disclose that limitation; do not claim successful rendering. Preserve meaningful existing diagrams and charts and avoid unnecessary dependencies or external services.
+- Where applicable, verify diagram and chart readability at narrow and desktop display widths, including label wrapping, alignment and legibility.
 - Do not duplicate governing instructions, invent missing information or expose confidential data; HTML comments are visible in raw source and are not private storage.
 - Keep validation claims evidence-based and distinguish historical results from current verification.
 
