@@ -45,7 +45,7 @@ Reuse verified context and preserve unaffected documentation. Repeated applicati
 
 ### Permanent project adoption
 
-For consistent future usage, add the following to the project's custom instructions or designated governing instructions:
+For consistent future usage, prepare the following for the project's custom instructions or designated governing instructions. Use an authorized non-browser capability to apply it when available; otherwise provide the text and manual steps for the user. Do not use in-app browser control, Computer Use or browser automation for adoption:
 
 > **README Management**
 >
@@ -108,5 +108,5 @@ For authorized writes, confirm current revisions, preserve recoverable history a
 
 Planning and this guidance do not independently authorize execution. Respect existing valid approvals and platform permissions. Do not automatically modify downstream projects, external settings or unrelated files. Do not introduce runtime dependencies, expose confidential information or claim unsupported results.
 
-For presentation-affecting README changes, verify the affected rendered sections at representative narrow and desktop widths and in light and dark themes where supported. Check visual hierarchy, spacing, wrapping, table and code-block overflow, navigation, legibility and applicable accessibility requirements, including diagram and chart readability, label wrapping and alignment where relevant. Distinguish source-based checks from actual rendered verification; disclose any unavailable or unverified previews.
+For presentation-affecting README changes, verify the affected rendered sections at representative narrow and desktop widths and in light and dark themes where supported. Use authorized non-browser rendering or preview artifacts; do not use in-app browser control, Computer Use or browser automation for these checks. Check visual hierarchy, spacing, wrapping, table and code-block overflow, navigation, legibility and applicable accessibility requirements, including diagram and chart readability, label wrapping and alignment where relevant. Distinguish source-based checks from actual rendered verification; disclose any unavailable or unverified previews.
 -->
