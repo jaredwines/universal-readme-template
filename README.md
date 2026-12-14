@@ -20,6 +20,8 @@ Quantitative charts require traceable data, appropriate labels, units and scales
 
 ## Usage
 
+Before any template application or permanent adoption, follow the mandatory repository blacklist preflight in the current raw [readme-template.md](readme-template.md), including for historical template revisions and bulk operations. Verify the target's stable GitHub repository ID; stop if blacklisted or if the current policy or identity cannot be verified. This template is excluded from Rotom Support and Steam Deck Support. The authoritative list is maintained only in the template. Independent README work without the template remains permitted. This is an instruction-based safeguard, not a GitHub permission restriction; older consumers that do not retrieve the current policy may bypass it.
+
 1. Retrieve the raw [readme-template.md](readme-template.md) through authorized access and identify its revision.
 2. Review the existing README, actual project sources and applicable governing instructions.
 3. Adapt the template to the project, preserving unique documentation, established references and safeguards.
@@ -48,6 +50,8 @@ Reuse verified context and preserve unaffected documentation. Repeated applicati
 For consistent future usage, prepare the following for the project's custom instructions or designated governing instructions. Use an authorized non-browser capability to apply it when available; otherwise provide the text and manual steps for the user. Do not use in-app browser control, Computer Use or browser automation for adoption:
 
 > **README Management**
+>
+> Before preparing or applying template adoption or using any template revision, retrieve the current authoritative repository blacklist from readme-template.md on main and follow its mandatory preflight. Stop if the target is excluded or the required verification is unavailable.
 >
 > Use the Universal README Template at https://github.com/jaredwines/universal-readme-template for applicable README creation, improvement and maintenance.
 >
